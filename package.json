@@ -1,0 +1,15 @@
+{
+  "name": "uups-token-vault",
+  "version": "1.0.0",
+  "description": "UUPS Upgradeable TokenVault System",
+  "scripts": {
+    "test": "hardhat test"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@openzeppelin/contracts": "^5.4.0",
+    "@openzeppelin/contracts-upgradeable": "^5.4.0",
+    "@openzeppelin/hardhat-upgrades": "^3.9.1",
+    "hardhat": "^2.19.0"
+  }
+}

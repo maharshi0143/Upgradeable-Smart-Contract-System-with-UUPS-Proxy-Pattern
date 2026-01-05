@@ -1,0 +1,17 @@
+version: 1.0.0
+project:
+  name: TokenVault UUPS System
+  description: Upgradeable smart contract system using UUPS proxy pattern
+contracts:
+  - contracts/TokenVaultV1.sol
+  - contracts/TokenVaultV2.sol
+  - contracts/TokenVaultV3.sol
+tests:
+  - test/TokenVaultV1.test.js
+  - test/upgrade-v1-to-v2.test.js
+  - test/upgrade-v2-to-v3.test.js
+  - test/security.test.js
+scripts:
+  - scripts/deploy-v1.js
+  - scripts/upgrade-to-v2.js
+  - scripts/upgrade-to-v3.js
